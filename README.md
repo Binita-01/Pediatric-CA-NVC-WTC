@@ -4,7 +4,7 @@ MATLAB code to quantify neurovascular coupling (NVC) from amplitude-integrated E
 
 Yu P, K C B, Li X, Stowe A, Raman L, Busch D, Liu H. Neurovascular Coupling Within 24 Hours After Pediatric Cardiac Arrest Is Associated with Brain Injury Biomarkers. Neurophotonics (submitted).
 
-Overview: The code calculates wavelet transform coherence between two non-stationary time series signal. It also computes time-resolved Significant Coherence (trSC) by averaging significant coherence over 20–150 min wavelet scales and over the first 24 hours after return of circulation. Requires MATLAB (tested on R2024a). 
+Overview: The code calculates wavelet transform coherence between two non-stationary time series signal. It also computes time-resolved Significant Coherence (trSC) by averaging significant coherence over 20–150 min wavelet scales and over the first 24 hours after return of circulation. Requires MATLAB (R2024a or later). 
 
 How to run: Download or clone this repository. Open MATLAB and add the folder to your path. Run wtc_nvc.m. This is the main script, and it calls the other functions.
 
