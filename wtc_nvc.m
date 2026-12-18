@@ -18,7 +18,7 @@ sampf = 1/5;
 end_hr   = 24;                   
 start_hr = 0; 
 
-startscale = 30;      % min
+startscale = 20;      % min
 endscale   = 150;     % min
 
 fsz = 20;
