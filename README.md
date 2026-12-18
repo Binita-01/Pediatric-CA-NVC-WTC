@@ -1,4 +1,4 @@
-# NVC after Pediatric Cardiac Arrest: Wavelet Transform Coherence (WTC) using aEEG–rSO₂
+# Wavelet Coherence-Based NVC After Pediatric Cardiac Arrest
 
 MATLAB code to quantify neurovascular coupling (NVC) from amplitude-integrated EEG (aEEG) and cerebral regional oxygen saturation (rSO₂) using wavelet transform coherence (WTC), as used in:
 
